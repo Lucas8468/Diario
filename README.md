@@ -1,56 +1,45 @@
-# Welcome to your Expo app 👋
+# 📔 DiarioApp
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Um aplicativo de diário pessoal leve, minimalista e focado em privacidade, desenvolvido com React Native e Expo. O diferencial do projeto é dar controle total ao usuário sobre seus dados, permitindo exportar e salvar os relatos em arquivos de texto (`.txt`) no local de sua escolha.
+![Demonstração do Aplicativo](./Captura%20de%20tela%202026-05-30%20050741.png)
+## 🚀 Funcionalidades
 
-## Get started
+- **Escrita Intuitiva:** Interface simples para criar, editar e visualizar notas diárias.
+- **Armazenamento Local:** Histórico salvo no próprio dispositivo de forma offline.
+- **Controle de Dados:** Liberdade para escolher a pasta local ou serviço de nuvem (Google Drive, iCloud, OneDrive) para salvar o arquivo `.txt` do diário.
+- **Multiplataforma:** Compatível com Android e iOS.
 
-1. Install dependencies
+## 🛠️ Tecnologias Utilizadas
 
+- [React Native](https://reactnative.dev) - Framework para desenvolvimento mobile nativo.
+- [Expo](https://expo.dev) - Plataforma e ecossistema de ferramentas para React Native.
+- [Expo FileSystem](https://expo.dev) - Manipulação de arquivos locais e geração do `.txt`.
+- [Expo Sharing](https://expo.dev) / DocumentPicker - Permite ao usuário escolher o destino do arquivo.
+
+## 📦 Como Executar o Projeto
+
+1. **Clone o repositório:**
    ```bash
-   npm install
+   git clone https://github.com/Lucas8468/Diario.git
    ```
 
-2. Start the app
+2. **Instale as dependências:**
+   ```bash
+   cd diario
+   npm install
+   # ou
+   yarn install
+   ```
 
+3. **Inicie o servidor do Expo:**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+4. **Execute no dispositivo:**
+   - Escaneie o QR Code com o aplicativo **Expo Go** (Android/iOS).
+   - Ou pressione `a` para rodar no emulador Android / `i` para o simulador iOS.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
